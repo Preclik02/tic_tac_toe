@@ -7,15 +7,25 @@ import (
 
 )
 
-func random() {
+func random(size int) int{
 
-	
+	var number int
 
 	now := time.Now()
 	seed := now.Second()
 
-	fmt.Println(second)
+	fmt.Println(seed)
 
+	number = seed * 12
+
+	if number < size {
+	
+	} else {
+		
+	}
+
+
+	return number 
 }
 
 func print_grid(grid [3][3]string) {
@@ -34,6 +44,9 @@ func main() {
 	}
 	fmt.Println(grid)
 	
-	random()
+	random_number := random(15)
+	
+	fmt.Println(random_number)
+
 
 }
